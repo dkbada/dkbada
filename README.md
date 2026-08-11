@@ -22,7 +22,7 @@
 
 ###
 
-<p align="left">I'm an Electrical Engineering student at Caltech interested in robotics. Always looking for ways to creatively solve problems.<br><br>- 📚 Full-time college student<br>- ⚡ In my free time I paint, draw, and journal</p>
+<p align="left">I'm an Electrical Engineering student at Caltech with a focus in robotics and intelligent systems. Always looking for ways to creatively solve problems.<br><br>- 📚 Full-time college student<br>- ⚡ In my free time I paint, draw, and journal</p>
 
 ###
 
