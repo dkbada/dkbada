@@ -5,6 +5,7 @@ I'm an electrical engineering student at Caltech (B.S. 2028, robotics minor). I 
 [LinkedIn](https://www.linkedin.com/in/kim-dami/) · [Portfolio](https://dkbada.github.io)
 
 ## Projects
+Please check out my portfolio website for a better picture of all of my projects!
 
 <table>
   <tr>
