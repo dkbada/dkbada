@@ -17,7 +17,7 @@ I'm an electrical engineering student at Caltech (B.S. 2028, robotics minor). I 
     <td width="50%" valign="top">
       <a href="https://dkbada.github.io/#projects"><img src="assets/racing.gif" width="100%" alt="Simulated race car on track beside a live map of its planned path"></a>
       <br><b><a href="https://dkbada.github.io/#projects">Autonomous racing</a></b><br>
-      Research at Caltech's Autonomous Robotics and Control Lab (2026 to present). I develop models that predict how opponent cars will move, and run them live in the lab's racing software. The code is private.
+      Research at Caltech's Autonomous Robotics and Control Lab (March 2026 to present). I develop models that predict how opponent cars will move, and run them live in the lab's racing software. The code is private.
       <br><sub>PyTorch, ROS 2, Assetto Corsa</sub>
     </td>
   </tr>
